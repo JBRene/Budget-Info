@@ -2,29 +2,23 @@ const budgetData = {
     james: {
         title: "James",
         breakdown: [
-            { category: "Mortgage", amount: 475 },
-            { category: "Bills", amount: 372 },
-            { category: "Groceries", amount: 334 },
-            { category: "Savings", amount: 90 },
-            { category: "Health", amount: 13 },
-            { category: "Entertainment", amount: 13 },
-            { category: "Holiday", amount: 26 },
-            { category: "Maintenance", amount: 26 },
-            { category: "Disposable", amount: 297 }
+            { category: "Mortgage", amount: 470 },
+            { category: "Expenses", amount: 420 },
+            { category: "Essentials", amount: 350 },
+            { category: "Car", amount: 80 },
+            { category: "Savings", amount: 110 },
+            { category: "Disposable", amount: 300 }
         ],
     },
     beth: {
         title: "Beth",
         breakdown: [
-            { category: "Mortgage", amount: 451 },
-            { category: "Bills", amount: 354 },
-            { category: "Groceries", amount: 317 },
-            { category: "Savings", amount: 86 },
-            { category: "Health", amount: 13 },
-            { category: "Entertainment", amount: 13 },
-            { category: "Holiday", amount: 25 },
-            { category: "Maintenance", amount: 25 },
-            { category: "Disposable", amount: 282 }
+            { category: "Mortgage", amount: 450 },
+            { category: "Expenses", amount: 400 },
+            { category: "Essentials", amount: 320 },
+            { category: "Car", amount: 80 },
+            { category: "Savings", amount: 100 },
+            { category: "Disposable", amount: 280 }
         ],
     },
 
