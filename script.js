@@ -3,7 +3,7 @@ const budgetData = {
         title: "James",
         breakdown: [
             { category: "Mortgage", amount: 470 },
-            { category: "Expenses", amount: 420 },
+            { category: "Expenses", amount: 430 },
             { category: "Essentials", amount: 350 },
             { category: "Car", amount: 80 },
             { category: "Savings", amount: 110 },
@@ -14,7 +14,7 @@ const budgetData = {
         title: "Beth",
         breakdown: [
             { category: "Mortgage", amount: 450 },
-            { category: "Expenses", amount: 400 },
+            { category: "Expenses", amount: 410 },
             { category: "Essentials", amount: 320 },
             { category: "Car", amount: 80 },
             { category: "Savings", amount: 100 },
